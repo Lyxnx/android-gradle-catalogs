@@ -110,7 +110,7 @@ viewpager2 = "1.1.0"
 
 wear = "1.4.0"
 wear-input = "1.2.0"
-wear-ongoing = "1.1.0"
+wear-ongoing = "1.1.1"
 wear-phone-interactions = "1.1.1"
 wear-remote-interactions = "1.3.0-rc01"
 wear-compose = "1.7.2"
