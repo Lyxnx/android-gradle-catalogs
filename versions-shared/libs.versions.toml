@@ -17,7 +17,7 @@ glide = "5.0.10"
 google-gms-plugin = "4.6.0"
 gson = "2.15.0"
 
-hilt = "2.60.1"
+hilt = "2.61"
 
 javapoet = "1.13.0"
 jetbrains-compose = "1.13.0"
