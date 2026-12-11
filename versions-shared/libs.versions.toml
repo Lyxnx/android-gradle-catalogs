@@ -11,7 +11,7 @@ catalogs-plugins = "1.3.2"
 coil = "2.7.0"
 
 firebase-bom = "35.2.0"
-fresco = "3.9.0"
+fresco = "3.10.0"
 
 glide = "5.0.10"
 google-gms-plugin = "4.6.0"
