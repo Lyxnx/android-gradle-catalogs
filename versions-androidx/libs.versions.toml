@@ -86,7 +86,7 @@ resourceinspection = "1.0.1"
 room = "2.8.5"
 room3 = "3.0.3"
 
-savedstate = "1.5.0"
+savedstate = "1.6.0-rc01"
 sharetarget = "1.2.0"
 slidingpanelayout = "1.2.0"
 startup = "1.2.0"
